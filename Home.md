@@ -1,4 +1,3 @@
 Welcome to the MonkeyGL wiki!
 # 
-![MonkeyGL](https://user-images.githubusercontent.com/18020559/184580860-a71faef7-9f9f-4168-8278-bae7642ef636.png)
-
+![MonkeyGL](https://user-images.githubusercontent.com/18020559/209536224-3c164afe-5915-4629-a3d1-e164dec07f76.png)
